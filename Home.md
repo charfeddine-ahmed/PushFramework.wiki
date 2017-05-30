@@ -6,3 +6,5 @@ Beside handling the standard request-response workflow, the library is also desi
 You can monitor the real time activity of your PF-powered server using a Deploy-only Dashboard. It will show detailed metrics about visitors, bandwidth, processing (throughput) and broadcast QoS, which would allow you to optimize and tackle performance problems with great comprehension.
 
 There is a dedicated website at your disposal to learn more and download complete examples around this library : http://www.pushframework.com
+
+**As of February 1st 2013**, a Visual C++ Custom Wizard is available to easily create a PF-based server project, by generating all code for you
